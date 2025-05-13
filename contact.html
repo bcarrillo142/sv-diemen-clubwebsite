@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SV Diemen</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo">SV Diemen</a>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul id="nav-links">
+      <li><a href="homepagina.html">Home</a></li>
+      <li><a href="#">Nieuws</a></li>
+      <li><a href="over.html">Over</a></li>
+      <li><a href="#">Agenda</a></li>
+      <li><a href="#">Uitslagen</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="contact-form">
+        <h1>Contacteer SV Diemen</h1>
+        <p>Heb je vragen? Vul dan onderstaand formulier in of neem direct contact met ons op.</p>
+        
+        <form id="contactForm" action="javascript:void(0)" method="post">
+            <label for="naam">Naam:</label>
+            <input type="text" id="naam" name="naam" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="bericht">Bericht:</label>
+            <textarea id="bericht" name="bericht" rows="5" required></textarea>
+
+            <button type="submit">Verzenden</button>
+        </form>
+
+        <div id="bedankt-bericht" style="display:none; color: green; margin-top: 20px;">
+            Bedankt voor je bericht! We zullen zo snel mogelijk reageren.
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
+  </footer>
+
+  <script>
+    //voor de nav bar 
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      menu.classList.toggle('active');
+    }
+
+    const form = document.getElementById('contactForm');
+    const bedanktBericht = document.getElementById('bedankt-bericht');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        form.reset();
+        bedanktBericht.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
