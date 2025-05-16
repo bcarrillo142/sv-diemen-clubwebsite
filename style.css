@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 */*nav bar css*/ 
 {
     margin: 0;
@@ -25,7 +25,7 @@
     text-decoration: none;
   }
   
-=======
+
 *
 /*nav bar css*/  
 {
@@ -71,7 +71,6 @@ body {
 }
 
 @media (max-width: 768px) {
->>>>>>> 6965b5908ac5ece4e4bc17049668cf5805a163e0
   .navbar ul {
     flex-direction: column;
     display: none;
