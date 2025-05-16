@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 */*nav bar css*/ 
 {
     margin: 0;
@@ -24,49 +25,93 @@
     text-decoration: none;
   }
   
+=======
+*
+/*nav bar css*/  
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #00307a;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #ddd;
+}
+
+@media (max-width: 768px) {
+>>>>>>> 6965b5908ac5ece4e4bc17049668cf5805a163e0
   .navbar ul {
-    list-style: none;
-    display: flex;
-    gap: 1.5rem;
-  }
-  
-  .navbar ul li a {
-    color: white;
-    text-decoration: none;
-    font-size: 1rem;
-    transition: color 0.3s ease;
-  }
-  
-  .navbar ul li a:hover {
-    color: #ddd;
-  }
-  
-  @media (max-width: 768px) {
-    .navbar ul {
-      flex-direction: column;
-      display: none;
-      background-color: #333;
-      position: absolute;
-      top: 60px;
-      right: 0;
-      width: 200px;
-    }
-  
-    .navbar ul.active {
-      display: flex;
-    }
-  
-    .menu-toggle {
-      display: block;
-      cursor: pointer;
-      color: white;
-      font-size: 1.5rem;
-    }
-  }
-  
-  .menu-toggle {
+    flex-direction: column;
     display: none;
+    background-color: #333;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
   }
+
+  .navbar ul.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    color: white;
+    font-size: 1.5rem;
+  }
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Voor de algemeene teksten*/
+main {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: grid;
+  grid-template-areas:
+  "text text foto foto";
+  gap: 10px;
+}
+
 
 /* Contactformulier */
 .contact-form {
@@ -114,6 +159,30 @@
 }
 
 
+/* Over Ons pagina*/
+.over-ons {
+  grid-area: text;
+}
+.over-ons h1 {
+    margin-bottom: 20px;
+    color: #004aad;
+}
+
+.over-ons p {
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+.club-foto {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.2em;
+    border: 2px dashed #999;
+    grid-area: foto;
+}
+
 
 
 
@@ -129,6 +198,5 @@ footer {
     text-align: center;
     padding: 15px 0;
     position: relative;
-    bottom: 0;
     width: 100%;
 }
