@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SV Diemen</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="../style.css" />
 </head>
 <body>
   <nav class="navbar">
@@ -12,19 +12,21 @@
     <span class="menu-toggle" onclick="toggleMenu()">☰</span>
     <ul id="nav-links">
       <li><a href="homepagina.html">Home</a></li>
-      <li><a href="#">Over</a></li>
-      <li><a href="#">Diensten</a></li>
+      <li><a href="#">Nieuws</a></li>
+      <li><a href="over.html">Over</a></li>
+      <li><a href="#">Agenda</a></li>
+      <li><a href="#">Uitslagen</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
 
-  <script src="script.js"></script>
+  <script>
+  //voor de nav bar 
+  function toggleMenu() {
+    const menu = document.getElementById('nav-links');
+    menu.classList.toggle('active');
+  }
+  </script>
 </body>
 </html>
 
-<script>
-function toggleMenu() {
-  const menu = document.getElementById('nav-links');
-  menu.classList.toggle('active');
-}
-</script>
