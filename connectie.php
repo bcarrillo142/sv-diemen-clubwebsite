@@ -6,6 +6,10 @@ class DB{
 
 public $pdo;
 
+public function getPDO() {
+    return $this->pdo;
+}
+
 public function __construct($db = "svdiemen", $user="root", $pwd="", $host="localhost"){
 
     try{
@@ -22,7 +26,5 @@ public function aanmelden($username,$email,$password){
 }
 
 }
-$pdo = new DB();
-
 
 ?>
