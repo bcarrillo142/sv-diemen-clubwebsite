@@ -1,16 +1,31 @@
 <?php
 
-require "connectie.php";
+require "../connectie.php";
+
+$db = new DB();
+$pdo = $db->getPDO();
+
 if($_SERVER["REQUEST_METHOD"] == "POST"){
 $username = $_POST["Username"];
 $email = $_POST["email"];
 $password = $_POST["pass"];
+$hashpassword = password_hash($password, PASSWORD_DEFAULT);
 
+ $sql = "INSERT INTO users (Naam, Email, Password) VALUES (:Naam, :Email, :HashPassword)";
+ $stmt = $pdo->prepare($sql);
 
+ try{
+$stmt->execute([
+'Naam' => $username,
+'Email' => $email,
+'HashPassword' => $hashpassword
+]);
+}catch(PDOException $e){
+    echo "Your Data could not be added to the database $e";
 }
 
 
-
+}
 
 ?>
 

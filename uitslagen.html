@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Over SV Diemen</title>
-  <link rel="stylesheet" href="../style.css" />
+  <title>Home - SV Diemen</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <nav class="navbar">
+    <img src="/afbeeldingen/DiemenLogo.jpg" alt="DiemenLogo" href="homepagina.html" width="100px">
     <a href="#" class="logo">SV Diemen</a>
     <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+      </a>
     <ul id="nav-links">
       <li><a href="homepagina.html">Home</a></li>
       <li><a href="nieuws.html">Nieuws</a></li>
@@ -17,5 +19,188 @@
       <li><a href="agenda.html">Agenda</a></li>
       <li><a href="uitslagen.html">Uitslagen</a></li>
       <li><a href="contact.html">Contact</a></li>
+        <li><a href="">Login/Aanmelden</a></li>
     </ul>
-  </nav>
+  </nav> <br/>
+
+
+  <header>
+    <h1>SV Diemen</h1>
+    <p>Uitslagen van de afgelopen wedstrijden</p>
+  </header>
+
+  <div class="container">
+    <h2>Wedstrijduitslagen 2024/2025</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Datum</th>
+          <th>Thuisteam</th>
+          <th>Uitteam</th>
+          <th>Uitslag</th>
+          <th>Competitie</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>12 mei 2025</td>
+          <td>SV Diemen</td>
+          <td>Sporting Almere</td>
+          <td>2 - 1</td>
+          <td>2e Klasse B</td>
+        </tr>
+        <tr>
+          <td>5 mei 2025</td>
+          <td>RKAVIC</td>
+          <td>SV Diemen</td>
+          <td>1 - 1</td>
+          <td>2e Klasse B</td>
+        </tr>
+        <tr>
+          <td>28 april 2025</td>
+          <td>SV Diemen</td>
+          <td>Swift</td>
+          <td>0 - 3</td>
+          <td>2e Klasse B</td>
+        </tr>
+        <tr>
+          <td>21 april 2025</td>
+          <td>FC Almere</td>
+          <td>SV Diemen</td>
+          <td>2 - 2</td>
+          <td>2e Klasse B</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Wedstrijduitslagen 2024/2025</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Datum</th>
+          <th>Thuisteam</th>
+          <th>Uitteam</th>
+          <th>Uitslag</th>
+          <th>Competitie</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>19 mei 2025</td>
+          <td>SV Diemen</td>
+          <td>Zeeburgia</td>
+          <td>1 - 2</td>
+          <td>1e Klasse A</td>
+        </tr>
+        <tr>
+          <td>12 mei 2025</td>
+          <td>AFC</td>
+          <td>SV Diemen</td>
+          <td>0 - 2</td>
+          <td>1e Klasse A</td>
+        </tr>
+        <tr>
+          <td>5 mei 2025</td>
+          <td>SV Diemen</td>
+          <td>WV-HEDW</td>
+          <td>3 - 3</td>
+          <td>1e Klasse A</td>
+        </tr>
+        <tr>
+          <td>28 april 2025</td>
+          <td>JOS Watergraafsmeer</td>
+          <td>SV Diemen</td>
+          <td>1 - 0</td>
+          <td>1e Klasse A</td>
+        </tr>
+        <tr>
+          <td>21 april 2025</td>
+          <td>SV Diemen</td>
+          <td>TOG</td>
+          <td>4 - 1</td>
+          <td>1e Klasse A</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="back-home">
+      <p><a href="homepagina.html">← Terug naar de homepagina</a></p>
+    </div>
+  </div>
+
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #003366;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #003366;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+th {
+  background-color: #003366;
+  color: white;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+.back-home {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.back-home a {
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-home a:hover {
+  text-decoration: underline;
+}
+  </style>
+
+
+
+
+
+
+<footer>
+<p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
+</footer>
+</body>
+</html>
