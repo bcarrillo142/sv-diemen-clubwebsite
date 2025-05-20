@@ -283,29 +283,43 @@ th {
   background-color: #717171;
 }
 
-// nieuws pagina
+
 
 /* Nieuws pagina */
-.nieuws-item {
-  background-color: #f8f8f8;
-  padding: 20px;
-  margin-bottom: 20px;
-  border-left: 5px solid #004aad;
-  border-radius: 6px;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
-.nieuws-item h2 {
-  color: #00307a;
-  margin-top: 0;
+.news-item {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  transition: box-shadow 0.3s;
 }
 
-.nieuws-item .datum {
-  font-size: 0.9em;
-  color: #777;
-  margin-bottom: 10px;
+.news-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
+.league-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+.league-table th,
+.league-table td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.league-table th {
+  background-color: #eaeaea;
+}
 
 
 
