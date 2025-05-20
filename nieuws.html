@@ -1,26 +1,17 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="nl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<<<<<<< HEAD
   <title>Nieuws - SV Diemen</title>
   <link rel="stylesheet" href="../style.css" />
 </head>
 <body>
+
+  <!-- Navigatiebalk -->
   <nav class="navbar">
-    <a href="index.html" class="logo">SV Diemen</a>
-=======
-  <title>Home - SV Diemen</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <nav class="navbar">
-    <img src="/afbeeldingen/DiemenLogo.jpg" alt="DiemenLogo" href="homepagina.html" width="100px">
-    <a href="#" class="logo">SV Diemen</a>
->>>>>>> ac8eaa6d0ada51da36b6c445f890f72c0889d377
+    <a href="homepagina.html" class="logo">SV Diemen</a>
     <span class="menu-toggle" onclick="toggleMenu()">☰</span>
-      </a>
     <ul id="nav-links">
       <li><a href="homepagina.html">Home</a></li>
       <li><a href="nieuws.html" class="active">Nieuws</a></li>
@@ -28,17 +19,57 @@
       <li><a href="agenda.html">Agenda</a></li>
       <li><a href="uitslagen.html">Uitslagen</a></li>
       <li><a href="contact.html">Contact</a></li>
-        <li><a href="">Login/Aanmelden</a></li>
     </ul>
-  </nav> <br/>
+  </nav>
 
+  <!-- Nieuwsartikelen -->
+  <main>
+    <h1>Laatste Nieuws</h1>
 
+    <section class="nieuws-item">
+      <h2>📅 12 mei 2025 - SV Diemen 1 pakt belangrijke zege</h2>
+      <p>
+        In een spannende wedstrijd tegen Sporting Almere heeft SV Diemen 1 met 2-1 gewonnen. De ploeg begon sterk en kwam al vroeg op voorsprong 
+        dankzij een doelpunt van spits Youssef El Amrani. Na de rust wist Almere terug te komen tot 1-1, maar in de 82e minuut zorgde aanvoerder 
+        Sem van Dijk met een schitterend afstandsschot voor de winnende treffer. Door deze overwinning klimt SV Diemen naar de vierde plek in de 
+        competitie, wat belangrijke perspectieven biedt richting de nacompetitie.
+      </p>
+    </section>
 
+    <section class="nieuws-item">
+      <h2>📅 8 mei 2025 - Jeugdtoernooi groot succes!</h2>
+      <p>
+        Het jaarlijkse jeugdtoernooi van SV Diemen was opnieuw een groot succes. Maar liefst 20 teams uit de regio namen deel aan een dag vol 
+        sportiviteit, gezelligheid en strijdlust. Onder een stralende lentezon genoten honderden bezoekers van spannende wedstrijden, een springkussen, 
+        een loterij en natuurlijk lekkere snacks van de kantine. Dankzij de inzet van meer dan 30 vrijwilligers verliep alles vlekkeloos.
+      </p>
+    </section>
 
+    <section class="nieuws-item">
+      <h2>📅 4 mei 2025 - Vrijwilligers gezocht</h2>
+      <p>
+        Voor het seizoen 2025-2026 is SV Diemen op zoek naar enthousiaste vrijwilligers die willen helpen bij uiteenlopende taken binnen de club. 
+        Denk aan kantinedienst, het begeleiden van jeugdteams, wedstrijdcoördinatie en onderhoud van het sportpark. 
+        Wil jij iets betekenen voor de club én onderdeel worden van een gezellige groep mensen? Meld je dan aan via het contactformulier.
+      </p>
+    </section>
 
+    <section class="nieuws-item">
+      <h2>📅 2 mei 2025 - Nieuwe tenues voor SV Diemen teams</h2>
+      <p>
+        Komend seizoen krijgen alle teams van SV Diemen een gloednieuw tenue! In samenwerking met onze nieuwe kledingsponsor is gekozen voor een modern 
+        ontwerp in de bekende clubkleuren blauw en wit. Tijdens de Clubdag op 18 mei worden de tenues officieel gepresenteerd en uitgedeeld aan de spelers.
+      </p>
+    </section>
+  </main>
 
-  <footer>
-    <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
-  </footer>
+  <!-- JavaScript voor menu-toggle -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      menu.classList.toggle('active');
+    }
+  </script>
+  
 </body>
 </html>
