@@ -105,55 +105,54 @@
     </table>
   </div>
 
-    <footer>
+  <footer>
     <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
   </footer>
 
-
   <script>
-  //voor de nav bar 
-  function toggleMenu() {
-    const menu = document.getElementById('nav-links');
-    menu.classList.toggle('active');
-  }
+    //voor de nav bar 
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      menu.classList.toggle('active');
+    }
 
-let slideIndex = 0;
-let slides = document.getElementsByClassName("slide");
-let dots = document.getElementsByClassName("dot");
-let timer;
+    let slideIndex = 0;
+    let slides = document.getElementsByClassName("slide");
+    let dots = document.getElementsByClassName("dot");
+    let timer;
 
-function showSlides(n = slideIndex) {
-  for (let i = 0; i < slides.length; i++) {
-    slides[i].style.display = "none";  
-  }
-  for (let i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" active", "");
-  }
+    function showSlides(n = slideIndex) {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+      }
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
 
-  slideIndex = n % slides.length;
-  if (slideIndex < 0) slideIndex = slides.length - 1;
+      slideIndex = n % slides.length;
+      if (slideIndex < 0) slideIndex = slides.length - 1;
 
-  slides[slideIndex].style.display = "block";  
-  dots[slideIndex].className += " active";
+      slides[slideIndex].style.display = "block";  
+      dots[slideIndex].className += " active";
 
-  timer = setTimeout(() => showSlides(slideIndex + 1), 4000); // automatisch wisselen elke 4s
-}
+      timer = setTimeout(() => showSlides(slideIndex + 1), 4000); // automatisch wisselen elke 4s
+    }
 
-function plusSlides(n) {
-  clearTimeout(timer);
-  showSlides(slideIndex + n);
-}
+    function plusSlides(n) {
+      clearTimeout(timer);
+      showSlides(slideIndex + n);
+    }
 
-function currentSlide(n) {
-  clearTimeout(timer);
-  showSlides(n - 1);
-}
+    function currentSlide(n) {
+      clearTimeout(timer);
+      showSlides(n - 1);
+    }
 
-// Start slideshow bij laden
-window.addEventListener("load", () => {
-  showSlides();
-});
-</script>
+    // Start slideshow bij laden
+    window.addEventListener("load", () => {
+      showSlides();
+    });
+  </script>
   
 </body>
 </html>
