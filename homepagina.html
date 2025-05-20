@@ -8,7 +8,7 @@
 </head>
 <body>
   <nav class="navbar">
-    <img src="/afbeeldingen/DiemenLogo.jpg" alt="DiemenLogo" href="homepagina.html">
+    <img src="/afbeeldingen/DiemenLogo.jpg" alt="DiemenLogo" href="homepagina.html" width="100px">
     <a href="#" class="logo">SV Diemen</a>
     <span class="menu-toggle" onclick="toggleMenu()">☰</span>
       </a>
@@ -20,15 +20,139 @@
       <li><a href="uitslagen.html">Uitslagen</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-  </nav>
+  </nav> <br/>
+
+<div class="slideshow-container">
+
+  <div class="slide fade">
+    <img src="/afbeeldingen/svdiemen1.jpg" alt="diemen1" />
+  </div>
+
+  <div class="slide fade">
+    <img src="/afbeeldingen/svdiemen2.jpg" alt="diemen2" />
+  </div>
+
+  <div class="slide fade">
+    <img src="/afbeeldingen/svdiemen3.jpg" alt="diemen3" />
+  </div>
+
+  <a class="prev" onclick="plusSlides(-1)">❮</a>
+  <a class="next" onclick="plusSlides(1)">❯</a>
+</div>
+<br/>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+
+  <div class="container">
+    <h2>Laatste Nieuws</h2>
+
+    <div class="news-item">
+      <a href="nieuws.html"><strong>📅 12 mei 2025 - SV Diemen 1 pakt belangrijke zege</strong></a>
+      <p>SV Diemen 1 heeft met 2-1 gewonnen van Sporting Almere en stijgt naar plek 4.</p>
+    </div>
+
+    <div class="news-item">
+      <a href="nieuws.html"><strong>📅 8 mei 2025 - Jeugdtoernooi groot succes!</strong></a>
+      <p>Met 20 teams en veel publiek was het toernooi een groot feest.</p>
+    </div>
+
+    <div class="news-item">
+      <a href="nieuws.html"><strong>📅 4 mei 2025 - Vrijwilligers gezocht</strong></a>
+      <p>We zoeken enthousiaste vrijwilligers voor het nieuwe seizoen. Doe mee!</p>
+    </div>
+
+    <a href="uitslagen.html"><h2>Stand - 2e Klasse B (2024/2025)</h2></a>
+    <table>
+      <thead>
+        <tr>
+          <th>Positie</th>
+          <th>Team</th>
+          <th>Gespeeld</th>
+          <th>Punten</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>FC Almere</td>
+          <td>20</td>
+          <td>48</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Swift</td>
+          <td>20</td>
+          <td>45</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>RKAVIC</td>
+          <td>20</td>
+          <td>41</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><strong>SV Diemen</strong></td>
+          <td>20</td>
+          <td>38</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
+  </footer>
 
   <script>
-  //voor de nav bar 
-  function toggleMenu() {
-    const menu = document.getElementById('nav-links');
-    menu.classList.toggle('active');
-  }
+    //voor de nav bar 
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      menu.classList.toggle('active');
+    }
+
+    let slideIndex = 0;
+    let slides = document.getElementsByClassName("slide");
+    let dots = document.getElementsByClassName("dot");
+    let timer;
+
+    function showSlides(n = slideIndex) {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+      }
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+
+      slideIndex = n % slides.length;
+      if (slideIndex < 0) slideIndex = slides.length - 1;
+
+      slides[slideIndex].style.display = "block";  
+      dots[slideIndex].className += " active";
+
+      timer = setTimeout(() => showSlides(slideIndex + 1), 4000); // automatisch wisselen elke 4s
+    }
+
+    function plusSlides(n) {
+      clearTimeout(timer);
+      showSlides(slideIndex + n);
+    }
+
+    function currentSlide(n) {
+      clearTimeout(timer);
+      showSlides(n - 1);
+    }
+
+    // Start slideshow bij laden
+    window.addEventListener("load", () => {
+      showSlides();
+    });
   </script>
+  
 </body>
 </html>
 
