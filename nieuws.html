@@ -15,7 +15,7 @@
     <span class="menu-toggle" onclick="toggleMenu()">☰</span>
     <ul id="nav-links">
       <li><a href="homepagina.html">Home</a></li>
-      <li><a href="nieuws.html" class="active">Nieuws</a></li>
+      <li><a href="nieuws.html">Nieuws</a></li>
       <li><a href="over.html">Over</a></li>
       <li><a href="agenda.html">Agenda</a></li>
       <li><a href="uitslagen.html">Uitslagen</a></li>
@@ -24,49 +24,52 @@
     </ul>
   </nav>
 
-  <!-- Nieuws Content -->
-  <main class="container">
-    <h1>Laatste Nieuws</h1>
 
-    <section class="news-list">
+   <div class="container">
+    <div class="nieuws-item">
+      <h2>SV Diemen boekt knappe overwinning op Zeeburgia</h2>
+      <p class="datum">19 mei 2025</p>
+      <p>In een spannende thuiswedstrijd wist SV Diemen met 3-2 te winnen van Zeeburgia. Met deze overwinning stijgt de club naar de vierde plaats in de 2e Klasse B.</p>
+    </div>
 
-      <article class="news-item">
-        <h3>📅 12 mei 2025 - SV Diemen 1 pakt belangrijke zege</h3>
-        <p>SV Diemen 1 heeft met 2-1 gewonnen van Sporting Almere en stijgt naar plek 4 in de ranglijst.</p>
-      </article>
+    <div class="nieuws-item">
+      <h2>Jeugdtoernooi groot succes</h2>
+      <p class="datum">11 mei 2025</p>
+      <p>Het jaarlijkse jeugdtoernooi van SV Diemen trok honderden bezoekers. Jongens en meisjes van O9 tot O13 speelden sportieve en spannende wedstrijden op een zonovergoten sportpark.</p>
+    </div>
 
-      <article class="news-item">
-        <h3>📅 8 mei 2025 - Jeugdtoernooi groot succes!</h3>
-        <p>Met 20 teams en veel publiek was het jaarlijkse jeugdtoernooi een daverend succes.</p>
-      </article>
+    <div class="nieuws-item">
+      <h2>Nieuwe shirtsponsor: Diemen Plaza</h2>
+      <p class="datum">2 mei 2025</p>
+      <p>Met trots kondigt SV Diemen aan dat Diemen Plaza de nieuwe hoofdsponsor is van het eerste elftal. De samenwerking loopt tot en met seizoen 2026/2027.</p>
+    </div>
 
-      <article class="news-item">
-        <h3>📅 4 mei 2025 - Vrijwilligers gezocht</h3>
-        <p>Voor het nieuwe seizoen zijn wij op zoek naar vrijwilligers. Meld je aan en help de club!</p>
-      </article>
 
-    </section>
+    <div class="nieuws-item">
+  <h2>Nieuwe kunstgrasvelden in gebruik genomen</h2>
+  <p class="datum">29 april 2025</p>
+  <p>Na maanden van werkzaamheden zijn de nieuwe kunstgrasvelden officieel geopend. Ze voldoen aan de nieuwste KNVB-eisen en zijn direct in gebruik genomen door de jeugdteams.</p>
+</div>
 
-    <!-- Standentabel -->
-    <section class="league-table">
-      <h2><a href="uitslagen.html">Stand - 2e Klasse B (2024/2025)</a></h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Positie</th>
-            <th>Team</th>
-            <th>Gespeeld</th>
-            <th>Punten</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>1</td><td>FC Almere</td><td>20</td><td>48</td></tr>
-          <tr><td>2</td><td>Swift</td><td>20</td><td>45</td></tr>
-          <tr><td>3</td><td>RKAVIC</td><td>20</td><td>41</td></tr>
-          <tr><td>4</td><td><strong>SV Diemen</strong></td><td>20</td><td>38</td></tr>
-        </tbody>
-      </table>
-    </section>
+<div class="nieuws-item">
+  <h2>O17 wint kampioenschap!</h2>
+  <p class="datum">21 april 2025</p>
+  <p>Ons O17-team heeft met een klinkende 5-1 overwinning op Buitenveldert het kampioenschap veiliggesteld. Grote feestvreugde na het laatste fluitsignaal!</p>
+</div>
+
+<div class="nieuws-item">
+  <h2>Vrijwilligersavond groot succes</h2>
+  <p class="datum">15 april 2025</p>
+  <p>Op vrijdagavond zijn tientallen vrijwilligers in het zonnetje gezet voor hun inzet bij de club. Bedankt voor alles wat jullie doen voor SV Diemen!</p>
+</div>
+
+  <div class="back-home">
+      <p><a href="homepagina.html">← Terug naar de homepagina</a></p>
+    </div>
+
+  </div>
+
+  
   </main>
 
   <!-- Footer -->
@@ -84,3 +87,62 @@
 
 </body>
 </html>
+
+<style>
+  body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #003366;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.nieuws-item {
+  border-bottom: 1px solid #ccc;
+  padding: 15px 0;
+}
+
+.nieuws-item:last-child {
+  border-bottom: none;
+}
+
+.datum {
+  color: #777;
+  font-size: 0.9em;
+}
+
+.back-home {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-home a {
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-home a:hover {
+  text-decoration: underline;
+}
+</style>
