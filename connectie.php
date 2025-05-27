@@ -21,7 +21,23 @@ public function __construct($db = "svdiemen", $user="root", $pwd="", $host="loca
 
 }
 
-public function aanmelden($username,$email,$password){
+public function Registreren($username,$email,$password){
+    $pdo = $this->pdo;
+$hashpassword = password_hash($password, PASSWORD_DEFAULT);
+
+ $sql = "INSERT INTO users (Naam, Email, Password) VALUES (:Naam, :Email, :HashPassword)";
+ $stmt = $pdo->prepare($sql);
+
+ try{
+$stmt->execute([
+'Naam' => $username,
+'Email' => $email,
+'HashPassword' => $hashpassword
+]);
+}catch(PDOException $e){
+    echo "Your Data could not be added to the database $e";
+}
+
 
 }
 

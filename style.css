@@ -284,7 +284,41 @@ th {
 }
 
 
+/* inlogpagina*/ 
 
+form{
+  justify-self:center;
+  justify-content: center;
+  display: inline-block;
+}
+
+#H1aanmelden{
+justify-self: center;
+}
+
+input{
+    margin: 0.25%;
+}
+   #Knop, #Knop2{
+        justify-self: center;
+        display: inline-block;
+        padding: 10px 25px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 15px;
+        transition: 0.3s ease-in-out;
+    }
+    :hover[type="submit"] {
+scale: 1.05;
+}
+th, td {
+  border: none;
+  padding: 8px;
+  text-align: center;
+}
 
 
 
