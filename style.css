@@ -97,7 +97,7 @@ body {
 }
 
 /* Voor de algemeene teksten*/
-main {
+#overID {
   max-width: 1000px;
   margin: 50px auto;
   padding: 20px;
@@ -110,8 +110,14 @@ main {
   gap: 10px;
 }
 
+#contactmain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
-/* Contactformulier */
+
+/* Contactformulier & Proeftraining */
 .contact-form {
     max-width: 600px;
     margin: 50px auto;
@@ -332,6 +338,7 @@ footer {
     color: white;
     text-align: center;
     padding: 15px 0;
-    position: relative;
+    position: fixed;
+    bottom: 0;
     width: 100%;
 }
