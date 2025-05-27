@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - SV Diemen</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <img src="/afbeeldingen/DiemenLogo.jpg" alt="DiemenLogo" href="homepagina.html" width="100px">
+    <a href="#" class="logo">SV Diemen</a>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+      </a>
+    <ul id="nav-links">
+      <li><a href="homepagina.html">Home</a></li>
+      <li><a href="nieuws.html">Nieuws</a></li>
+      <li><a href="over.html">Over</a></li>
+      <li><a href="agenda.html">Agenda</a></li>
+      <li><a href="uitslagen.html">Uitslagen</a></li>
+      <li><a href="contact.html">Contact</a></li>
+        <li><a href="">Login/Aanmelden</a></li>
+    </ul>
+  </nav> <br/>
+  
+  <main id="contactmain">
+    <section class="contact-form">
+        <h1>Aanmelden SV Diemen</h1>
+        <p>Wil jij je graag aanmelden bij de club en/of proeftraining? Vul dit formulier dan in!</p>
+        
+        <form id="contactForm" action="javascript:void(0)" method="post">
+            <label for="naam">Voor- en Achternaam:</label>
+            <input type="text" id="naam" name="naam" placeholder="Voor- en Achternaam" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="E-mail" required>
+
+            <label for="proeftraining">proeftraining?:</label>
+            <textarea id="text" name="proeftraining" placeholder="Ja of Nee" required></textarea>
+
+            <label for="AanmeldenClub">Aanmelden voor een Team:</label>
+            <textarea id="text" name="AanmeldenClub" placeholder="Ja of Nee" required></textarea>
+
+            <label for="Bericht">Opmerking en Team waar je graag bij mee wilt doen(proeftraining):</label>
+            <textarea id="bericht" name="bericht" rows="6" placeholder="Opmerking en Team(proeftraining)" required></textarea>
+
+            <button type="submit">Verzenden</button>
+        </form>
+
+        <div id="bedankt-bericht" style="display:none; color: green; margin-top: 20px;">
+            Bedankt voor je Aanmelding! Wij zullen zo snel mogelijk u een bericht sturen met meer informatie.
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
+  </footer>
+
+  <script>
+    //voor de nav bar 
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      menu.classList.toggle('active');
+    }
+    //voor het formulier
+    const form = document.getElementById('contactForm');
+    const bedanktBericht = document.getElementById('bedankt-bericht');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        form.reset();
+        bedanktBericht.style.display = 'block';
+    });
+  </script>
+</body>
+</html>

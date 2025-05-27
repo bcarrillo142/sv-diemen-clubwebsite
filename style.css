@@ -97,7 +97,7 @@ body {
 }
 
 /* Voor de algemeene teksten*/
-main {
+#overID {
   max-width: 1000px;
   margin: 50px auto;
   padding: 20px;
@@ -110,8 +110,14 @@ main {
   gap: 10px;
 }
 
+#contactmain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
-/* Contactformulier */
+
+/* Contactformulier & Proeftraining */
 .contact-form {
     max-width: 600px;
     margin: 50px auto;
@@ -286,6 +292,7 @@ th {
 
 /* inlogpagina*/ 
 
+<<<<<<< HEAD
 form{
   justify-self:center;
   justify-content: center;
@@ -319,6 +326,43 @@ th, td {
   padding: 8px;
   text-align: center;
 }
+=======
+/* Nieuws pagina */
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.news-item {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  transition: box-shadow 0.3s;
+}
+
+.news-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.league-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+.league-table th,
+.league-table td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.league-table th {
+  background-color: #eaeaea;
+}
+>>>>>>> f65a56c769b74b969b52891f3d5faa86e79831e4
 
 
 
@@ -331,6 +375,7 @@ footer {
     color: white;
     text-align: center;
     padding: 15px 0;
-    position: relative;
+    position: fixed;
+    bottom: 0;
     width: 100%;
 }

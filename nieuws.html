@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Over SV Diemen</title>
-  <link rel="stylesheet" href="../style.css" />
+  <title>Nieuws - SV Diemen</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-- Navigatie -->
   <nav class="navbar">
-    <a href="#" class="logo">SV Diemen</a>
+    <img src="/afbeeldingen/DiemenLogo.jpg" alt="DiemenLogo" width="100px">
+    <a href="homepagina.html" class="logo">SV Diemen</a>
     <span class="menu-toggle" onclick="toggleMenu()">☰</span>
     <ul id="nav-links">
       <li><a href="homepagina.html">Home</a></li>
@@ -17,17 +20,129 @@
       <li><a href="agenda.html">Agenda</a></li>
       <li><a href="uitslagen.html">Uitslagen</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <li><a href="#">Login/Aanmelden</a></li>
     </ul>
   </nav>
 
 
+   <div class="container">
+    <div class="nieuws-item">
+      <h2>SV Diemen boekt knappe overwinning op Zeeburgia</h2>
+      <p class="datum">19 mei 2025</p>
+      <p>In een spannende thuiswedstrijd wist SV Diemen met 3-2 te winnen van Zeeburgia. Met deze overwinning stijgt de club naar de vierde plaats in de 2e Klasse B.</p>
+    </div>
+
+    <div class="nieuws-item">
+      <h2>Jeugdtoernooi groot succes</h2>
+      <p class="datum">11 mei 2025</p>
+      <p>Het jaarlijkse jeugdtoernooi van SV Diemen trok honderden bezoekers. Jongens en meisjes van O9 tot O13 speelden sportieve en spannende wedstrijden op een zonovergoten sportpark.</p>
+    </div>
+
+    <div class="nieuws-item">
+      <h2>Nieuwe shirtsponsor: Diemen Plaza</h2>
+      <p class="datum">2 mei 2025</p>
+      <p>Met trots kondigt SV Diemen aan dat Diemen Plaza de nieuwe hoofdsponsor is van het eerste elftal. De samenwerking loopt tot en met seizoen 2026/2027.</p>
+    </div>
 
 
+    <div class="nieuws-item">
+  <h2>Nieuwe kunstgrasvelden in gebruik genomen</h2>
+  <p class="datum">29 april 2025</p>
+  <p>Na maanden van werkzaamheden zijn de nieuwe kunstgrasvelden officieel geopend. Ze voldoen aan de nieuwste KNVB-eisen en zijn direct in gebruik genomen door de jeugdteams.</p>
+</div>
 
+<div class="nieuws-item">
+  <h2>O17 wint kampioenschap!</h2>
+  <p class="datum">21 april 2025</p>
+  <p>Ons O17-team heeft met een klinkende 5-1 overwinning op Buitenveldert het kampioenschap veiliggesteld. Grote feestvreugde na het laatste fluitsignaal!</p>
+</div>
 
+<div class="nieuws-item">
+  <h2>Vrijwilligersavond groot succes</h2>
+  <p class="datum">15 april 2025</p>
+  <p>Op vrijdagavond zijn tientallen vrijwilligers in het zonnetje gezet voor hun inzet bij de club. Bedankt voor alles wat jullie doen voor SV Diemen!</p>
+</div>
 
+  <div class="back-home">
+      <p><a href="homepagina.html">← Terug naar de homepagina</a></p>
+    </div>
+
+  </div>
+
+  
+  </main>
+
+  <!-- Footer -->
   <footer>
     <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
   </footer>
+
+  <!-- Script voor menu toggle -->
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('nav-links');
+      menu.classList.toggle('active');
+    }
+  </script>
+
 </body>
 </html>
+
+<style>
+  body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #003366;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.nieuws-item {
+  border-bottom: 1px solid #ccc;
+  padding: 15px 0;
+}
+
+.nieuws-item:last-child {
+  border-bottom: none;
+}
+
+.datum {
+  color: #777;
+  font-size: 0.9em;
+}
+
+.back-home {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-home a {
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-home a:hover {
+  text-decoration: underline;
+}
+</style>
