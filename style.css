@@ -195,8 +195,9 @@ body {
   background-color: white;
 }
 
-h2 {
-  color: #003366;
+h1, h2 {
+  text-align: center;
+  color: #004aad;
 }
 
 .news-item {
@@ -290,8 +291,6 @@ th {
 }
 
 
-/* inlogpagina*/ 
-
 /* Nieuws pagina */
 .news-list {
   display: flex;
@@ -328,18 +327,42 @@ th {
   background-color: #eaeaea;
 }
 
+/* Agenda */
+.season-calendar, .team-calendar {
+  max-width: 800px;
+  margin: 20px auto;
+  border: 2px solid #004aad;
+  padding: 15px;
+  border-radius: 8px;
+}
 
+.season-calendar ul, .team-calendar ul {
+  list-style-type: none;
+  padding: 0;
+}
 
+.season-calendar li, .team-calendar li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ccc;
+}
 
+.team-select {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.team-select select {
+  padding: 10px;
+  font-size: 1em;
+}
 
 
 /* Footer */
 footer {
-    background-color: #00307a;
-    color: white;
-    text-align: center;
-    padding: 15px 0;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
 }

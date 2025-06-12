@@ -22,12 +22,41 @@
         <li><a href="inloggen.html">Login/Aanmelden</a></li>
     </ul>
   </nav> <br/>
+
+  <h1>Agenda Seizoen 2025-2026</h1>
+
+  <!-- Algemene Seizoenskalender -->
+  <div class="season-calendar">
+    <h2>Seizoenskalender (Club Events)</h2>
+    <ul>
+      <li>🗓️ 30 augustus 2025 - Seizoensopening met barbecue & familietoernooi</li>
+      <li>🗓️ 18 oktober 2025 - Oktoberfest avond in de kantine</li>
+      <li>🗓️ 22 december 2025 - Kerstdiner voor alle leden en vrijwilligers</li>
+      <li>🗓️ 12 april 2026 - Paasbrunch & Paastoernooi</li>
+      <li>🗓️ 24 mei 2026 - Pinksterdiner & familie-avond</li>
+      <li>🗓️ 14 juni 2026 - Seizoensafsluiting & kampioenenviering</li>
+    </ul>
+  </div><br></br>
+
+  <!-- Team selectie -->
+  <div class="team-select">
+    <label for="team">Selecteer jouw team: </label>
+    <select id="team" onchange="showTeamCalendar()">
+      <option value="">-- Selecteer een team --</option>
+      <option value="Zondag1">Zondag 1</option>
+      <option value="Zaterdag1">Zaterdag 1</option>
+      <option value="JO19">JO19-1</option>
+      <option value="MO17">MO17-1 (Meisjes Onder 17)</option>
+      <option value="Veteranen">Veteranen 45+</option>
+    </select>
+  </div>
+
+  <!-- Team-agenda -->
+  <div class="team-calendar" id="team-calendar" style="display: none;">
+    <h2 id="team-title"></h2>
+    <ul id="team-events"></ul>
+  </div>
   
-
-
-
-
-
 
   <footer>
     <p>&copy; 2025 SV Diemen. Alle rechten voorbehouden.</p>
@@ -39,6 +68,70 @@
       const menu = document.getElementById('nav-links');
       menu.classList.toggle('active');
     }
+
+    //voor agenda
+     const teamData = {
+    Zondag1: [
+      '7 september 2025 - Thuiswedstrijd vs AFC Amsterdam',
+      '21 september 2025 - Uitwedstrijd vs Sporting Noord',
+      '12 oktober 2025 - Thuiswedstrijd vs Zeeburgia',
+      '9 november 2025 - Uitwedstrijd vs WVHEDW',
+      '15 februari 2026 - Clubtoernooi',
+    ],
+    Zaterdag1: [
+      '6 september 2025 - Thuiswedstrijd vs Legmeervogels',
+      '20 september 2025 - Uitwedstrijd vs SDZ',
+      '11 oktober 2025 - Thuiswedstrijd vs Eendracht',
+      '8 november 2025 - Uitwedstrijd vs GeuzenMiddenmeer',
+      '22 maart 2026 - Internationaal Vriendschappelijk Toernooi',
+    ],
+    JO19: [
+      '13 september 2025 - Competitiewedstrijd vs DWS JO19-1',
+      '27 september 2025 - Competitiewedstrijd vs AFC JO19-2',
+      '25 oktober 2025 - Thuiswedstrijd vs Blauw-Wit JO19-1',
+      '29 november 2025 - Uitwedstrijd vs Buitenveldert JO19-1',
+      '10 mei 2026 - Jeugdtoernooi Diemen',
+    ],
+    MO17: [
+      '14 september 2025 - Competitiewedstrijd vs Fortuna MO17-1',
+      '28 september 2025 - Thuiswedstrijd vs SDZ MO17-1',
+      '19 oktober 2025 - Competitiewedstrijd vs Sporting Noord MO17-1',
+      '30 november 2025 - Vriendschappelijk Toernooi',
+      '26 april 2026 - Meidenvoetbaldag',
+    ],
+    Veteranen: [
+      '5 oktober 2025 - Thuiswedstrijd vs Haarlem Veteranen',
+      '19 oktober 2025 - Uitwedstrijd vs SDZ Veteranen',
+      '16 november 2025 - Veteranentoernooi',
+      '22 februari 2026 - Uitwedstrijd vs AFC Veteranen',
+      '7 juni 2026 - Veteranendag met diner',
+    ]
+  };
+
+  // Functie om agenda te tonen op basis van gekozen team
+  function showTeamCalendar() {
+    const teamSelect = document.getElementById('team');
+    const selectedTeam = teamSelect.value;
+    const calendar = document.getElementById('team-calendar');
+    const teamTitle = document.getElementById('team-title');
+    const teamEvents = document.getElementById('team-events');
+
+    if (selectedTeam === '') {
+      calendar.style.display = 'none';
+      return;
+    }
+
+    teamTitle.textContent = `Agenda voor ${selectedTeam}`;
+    teamEvents.innerHTML = '';
+
+    teamData[selectedTeam].forEach(event => {
+      const li = document.createElement('li');
+      li.textContent = event;
+      teamEvents.appendChild(li);
+    });
+
+    calendar.style.display = 'block';
+  }
   </script>
 </body>
 </html>
