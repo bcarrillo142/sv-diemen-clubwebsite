@@ -1,7 +1,5 @@
 <?php
 
-
-
 class DB{
 
 public $pdo;
@@ -37,10 +35,7 @@ $stmt->execute([
 }catch(PDOException $e){
     echo "Your Data could not be added to the database $e";
 }
-
-
 }
-
 }
 
 ?>
